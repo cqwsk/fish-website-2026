@@ -1,0 +1,179 @@
+:root {
+    --main-background: rgb(40, 44, 54);
+    --main-text-color: rgb(205, 220, 224);
+    --bright-highlight: rgba(208, 173, 178, 0.292);
+    --dark-hightlight: rgba(0, 0, 0, 0.233);
+    --content-border: rgb(219, 200, 200);
+    --navbar-background: rgb(14, 17, 27);
+    --navbar-hover: rgb(55, 43, 83);
+    --second-heading-text-color: rgb(196, 223, 255);
+}
+
+.blackout {
+    color: transparent;
+    background-color: black;
+}
+
+.navbar {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: space-around;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    z-index: 100;
+}
+
+.centre-content {
+    width: 75%;
+    margin: 25px auto;
+    text-align: center;
+    border: 2px solid var(--content-border);
+    border-radius: 5px;
+    padding-bottom: 10px;
+    padding-left: 2%;
+    padding-right: 2%;
+    animation: fade-in 0.8s ease-in;
+    transition: transform 0.5s;
+}
+
+.centre-content:hover {
+    transform: scale(1.02) rotate(0.2deg);
+}
+
+@keyframes fade-in {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.h2-style {
+    font-size: 1.5em;
+    font-family: monospace;
+    font-weight: bold;
+    font-style: italic;
+    display: block;
+    margin-block-start: 0.83em;
+    margin-block-end: 0.83em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+}
+
+.narrow-list {
+    text-align: left;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 600px;
+}
+
+.secondary-heading {
+    color: var(--second-heading-text-color);
+    background-color: var(--dark-hightlight);
+}
+
+.selected-page, .selected-page:link, .selected-page:visited {
+    color: lightyellow;
+}
+
+.table-list {
+    text-align: left;
+}
+
+#css-check {
+    text-align: center;
+}
+
+#css-check-link {
+    background-color: transparent;
+    width: auto;
+}
+
+#sitemap {
+    padding-bottom: 20px;
+    background-color: var(--bright-highlight);
+    padding: 0;
+}
+
+body {
+    background-color: var(--main-background);
+    color: rgb(205, 220, 224);
+    font-family: Helvetica, sans-serif;
+    font-size: 1.1rem;
+    vertical-align: middle;
+    overscroll-behavior-y: none;
+    margin-top: 50px;
+}
+
+html {
+    overscroll-behavior-y: none;
+}
+
+footer {
+    text-align: center;
+}
+
+hr {
+    border: 1px dashed grey;
+}
+
+h1, h2, h3 {
+    font-family: 'Consolas', monospace;
+    font-style: italic;
+    text-align: center;
+}
+
+span {
+    font-style: normal;
+    color: rgb(156, 242, 242);
+    background-color: rgba(160, 95, 152, 0.374);
+}
+
+table, th, td {
+    margin-left: auto;
+    margin-right: auto;
+    border: solid 2px rgba(152, 228, 255, 0.518);
+    border-collapse: collapse;
+    padding: 4px;
+}
+
+table {
+    width: 100%;
+}
+
+td > ul {
+    vertical-align: top;
+}
+
+a {
+    display: inline-block;
+    width: 100%;
+    text-decoration: none;
+    padding: 15px 0;
+    background-color: var(--navbar-background);
+}
+
+a:link {
+    color: rgb(148, 214, 240);
+}
+
+a:visited {
+    color: rgb(235, 203, 247);
+}
+
+a:hover {
+    color: rgb(127, 195, 255);
+    background-color: var(--navbar-hover);
+}
+
+mark {
+    color: var(--main-text-color);
+    background-color: var(--bright-highlight);
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html lang="en">
+	<head>
+		<title>comments</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="websystems.css"/>
+	</head>
+	
+	<body>
+		<nav>
+			<div class="navbar">
+				<a href="index.html">home</a>
+				<a href="past.html">past</a>
+				<a href="future.html">future</a>
+				<a class="selected-page" href="comments.html"><i><b>comments</b></i></a>
+			</div>
+		</nav>
+		<hr>
+		<main>
+			<h1>comments page <span>^_^</span></h1>
+			<hr>
+			<div class="centre-content">
+				<h2>site structure</h2>
+				<p>starting at the homepage, the user can access the <mark>past</mark>, <mark>future</mark> and <mark>comments</mark> pages. the user can access <mark>ALL</mark> pages from any page on the site using the navbar at the top of each page.</p>
+				<img id="sitemap" src="images/sitemap.png" alt="Diagram of navigation flow from home page" width="250"/>
+				<!-- diagram created by me. -->
+				<h3 class="secondary-heading">page descriptions</h3>
+				<ul class="narrow-list">
+					<li>index.html: a home page with a brief summary of who i am and a picture of me</li>
+					<li>past.html: a summary of my early life, past work experience and frameworks used</li>
+					<li>future.html: hopes for what i aim to achieve in the future.</li>
+					<li>comments.html (current page): notes and explanations of design choices + accessibility considerations i made while creating this website for the assignment.</li>
+				</ul>
+			</div>
+
+			<div class="centre-content">
+				<h2>internal structure</h2>
+					<h3 class="secondary-heading">semantic tags</h3>
+					<p>
+						i have used semantic tags for grouping such as <mark>nav</mark>, <mark>footer</mark> and <mark>main</mark> instead of only div elements to add semantic meaning to each section of my pages. this improves the accessibility of my site for screenreaders, which are used by vision-impaired users to navigate the site. as opposed to only using divs, which do not provide meaningful information for a screenreader to understand where each section of content is on the page, i have used semantic tags so accessibility tools can provide users of where they are on the page. for example, if the user encounters the <mark>footer</mark> tag, they will know that they're nearing the end of the page.
+					</p>
+					<img src="images/semantic-html.jpg" alt="Diagram illustrating difference between semantic html and using only div elements" width="250"/>
+					<!-- image obtained from https://seo.co/semantic-html/ -->
+					
+					<h3 class="secondary-heading">text formatting</h3>
+					<p>for the actual content itself, i use a structure of:</p>
+
+					<div class="narrow-list">
+						<ol>
+							<li>a navbar containing links to all pages at the top of the screen</li>
+							<li>headings (h1-3)</li>
+							<li>p for paragraph text</li>
+							<li>ul for unordered lists, ol for ordered lists</li>
+							<li>tables for columnal organisation</li>
+							<li>a footer containing the author name, year of publication and email.</li>
+						</ol>
+					</div>
+					
+					<p>images were also added for visual appeal. alt text has been included for all images and also appears as a tooltip upon hovering. overscroll has been disabled so users cannot scroll past the top or bottom of the page.</p>
+			</div>
+
+			<div class="centre-content">
+				<h2>styling</h2>
+				<table>
+					<tr>
+						<th>selector</th>
+						<th>effects</th>
+						<th>location</th>
+					</tr>
+					<tr>
+						<td>h1, h2, h3</td>
+						<td>emphasis on heading text, creating a clear separation between the title of a section and its contents</td>
+						<td>all pages</td>
+					</tr>
+					<tr>
+						<td>a (+ pseudo classes)</td>
+						<td>add different colours for unvisited, visited and hover actions for links.</td>
+						<td>navbar at top of page</td>
+					</tr>
+					<tr>
+						<td>mark</td>
+						<td>add highlights to text for visual emphasis.</td>
+						<td>paragraph text</td>
+					</tr>
+					<tr>
+						<td>centre-content (class selector)</td>
+						<td>group together similar sections of content for style reuse. surround related paragraphs of text with a modern rounded border for aesthetic appeal.</td>
+						<td>body content on page, images, secondary headings, navbar</td>
+					</tr>
+					<tr>
+						<td>span</td>
+						<td>add decoration to main headings</td>
+						<td>page headings</td>
+					</tr>
+					<tr>
+						<td>navbar (class)</td>
+						<td>evenly space navigation links within navbar. keep position of the navbar at the top of the screen at all times, so users do not have to continuously scroll back up every time they want to visit a new page.</td>
+						<td>all pages</td>
+					</tr>
+					<tr>
+						<td>narrow-list (class)</td>
+						<td>control maximum width of text inside list elements, so that they are easy to read no matter the width of the screen</td>
+						<td>all list items e.g. hobbies, tech stack, page list</td>
+					</tr>
+					<tr>
+						<td>sitemap (id)</td>
+						<td>control padding and background image colour for clear colour contrast on sitemap image</td>
+						<td>comments page, sitemap image</td>
+					</tr>
+				</table>
+			</div>
+
+			<div class="centre-content">
+				<h2>graphic design</h2>
+				<h3 class="secondary-heading">colours</h3>
+				<p>i kept the theme of my site very minimal. i stuck to a colour palette of muted purples, pinks and blues. an accent colour of aqua was used in titles for decoration.
+					<br/>
+					i have ensured that adequate colour contrast is present throughout the website by using a dark background with a light foreground text, and bright accent colours for borders and dividers. borders for content sections are slightly rounded for a modern look.
+				</p>
+
+				<h3 class="secondary-heading">layout</h3>
+				<p>i have used div elements to group together sections of related content. ample whitespace has been used for easier reading and logical arragement of page sections. animations are kept minimal to not distract from the content. a <mark>navbar</mark> is located at the top of the screen so that users can easily navigate to all other pages. the current page is styled with italics and bold so the user can easily identify what page they are currently on.
+					<br>
+					<br>
+					to accomodate for mobile users, i have set the viewport in the <mark>head</mark> tag to scale with the device width. this ensures that no matter what device a user visits this website from, the content is always scaled appropriately.
+				</p>
+
+				<h3 class="secondary-heading">typefaces</h3>
+				<p>i have chosen monospace font for the headings for a modern and minimal look. body text is sans serif so that the content is easy to read.</p>
+			</div>
+
+			<div class="centre-content">
+				<h2>accessibility</h2>
+				<h3 class="secondary-heading">alt attribute</h3>
+				<p>the <b>alt</b> attribute has been added to all images to provide a screenreader-friendly description of images on this site. this allows vision-impaired users to read the contents of the image. in the case that the images can't be loaded due to connectivity issues, the alt text provides a helpful description of the image so that users still gain context of the image.</p>
+
+				<h3 class="secondary-heading">without css/javascript</h3>
+				<p>when css and javascript are turned off, the site is still functional. however, since the styling has been removed, the text becomes black against a white background and all content is left-aligned. all navigation is functional with both mouse clicks and tab/enter. the html passes all checks (aside from info messages) on http://validator.w3.org/.</p>
+			</div>
+		</main>
+
+		<footer>
+			<hr>
+			<p>Blue Fish 2026. bluefish@<span class="blackout">FAKEEMAIL</span>.com</p>
+		</footer>
+	</body>
+</html>
